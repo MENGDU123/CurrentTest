@@ -1,2 +1,24 @@
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# IDE / editor
 .idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Runtime logs
+logs/
+*.log
+
+# Local scratch and review artifacts
+.review_tmp/
+
+# Office temporary lock files
+~$*
